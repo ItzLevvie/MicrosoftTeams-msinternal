@@ -4,7 +4,7 @@ param (
     [string]$Environment,
 
     [Parameter(Mandatory = $true)]
-    [ValidateSet("ring0", "ring0_s", "ring1", "ring1_5", "ring1_6", "ring2", "ring3", "ring3_6", "ring3_9", "general", "general_gcc", IgnoreCase = $false)]
+    [ValidateSet("ring0", "ring0_s", "ring1", "ring1_5", "ring1_6", "ring2", "ring3", "ring3_6", "ring3_9", "general", IgnoreCase = $false)]
     [string]$Ring,
 
     [Parameter(Mandatory = $true)]
@@ -39,7 +39,7 @@ $TenantId = $TenantId.ToLower()
 $ObjectId = $ObjectId.ToLower()
 
 #
-if ($Environment -eq "prod" -or $Environment -eq "gcc") {
+if ($Environment -eq "prod") {
     $ecsUrl = "https://config.teams.microsoft.com"
 }
 if ($Environment -eq "gcchigh") {
@@ -134,7 +134,7 @@ while ($maxAttempts -le 32) {
             $convertFileSizeToMB = [string]$fileUrl.Headers["Content-Length"] / 1024 / 1024
             $roundFileSize = [System.Math]::Round($convertFileSizeToMB)
 
-            #Write-Output "  [DEBUG]: $ecsUrl/config/v1/MicrosoftTeams/$($platformId)_1.0.0.0?environment=$($Environment)&audienceGroup=$($Ring)&teamsRing=$($Ring)&id=$($ObjectId)&tenantId=$($TenantId)&agent=TeamsBuilds"
+            Write-Output "  [DEBUG]: $ecsUrl/config/v1/MicrosoftTeams/$($platformId)_1.0.0.0?environment=$($Environment)&audienceGroup=$($Ring)&teamsRing=$($Ring)&id=$($ObjectId)&tenantId=$($TenantId)&agent=TeamsBuilds"
             Write-Output "  $buildVersion ($Platform) - published on $formatDate with $roundFileSize MB: $staticsUrl/$filePath/$buildVersion/$fileName"
         }
         break
