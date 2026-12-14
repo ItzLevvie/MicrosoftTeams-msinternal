@@ -1,6 +1,6 @@
 param (
     [Parameter(Mandatory = $true)]
-    [ValidateSet("prod", "gcc", "gcchigh", "dod", "gallatin", IgnoreCase = $false)]
+    [ValidateSet("prod", "gcc", "gcchigh", "dod", "gallatin", "bleu", IgnoreCase = $false)]
     [string]$Environment,
 
     [Parameter(Mandatory = $true)]
@@ -50,6 +50,9 @@ if ($Environment -eq "dod") {
 }
 if ($Environment -eq "gallatin") {
     $ecsUrl = "https://mooncake.config.teams.microsoft.com"
+}
+if ($Environment -eq "bleu") {
+    $ecsUrl = "https://c2s.config.ecs.svc.sovcloud.fr"
 }
 
 #
