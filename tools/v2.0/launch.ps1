@@ -14,7 +14,7 @@ Write-Output "  Teams 2.1 — Microsoft Teams Rooms:"
 Write-Output ""
 Write-Output $horizontalLine
 Write-Output ""
-Write-Output "URLs for the latest Canary Slimcore (R0s) build of Microsoft Teams:"
+Write-Output "URLs for the latest Canary SlimCore (R0s) build of Microsoft Teams:"
 Write-Output ""
 Write-Output "  Teams 2.1 — Microsoft Teams:"
 & "..\..\src\Get-MicrosoftTeams.ps1" -Environment "prod" -Ring "ring0_s" -Platform "win-x64" -Version "2.1" -Client "Desktop" -ObjectId "3a7cf1d3-06fa-4ead-bf45-a6286ff2620a" -TenantId "72f988bf-86f1-41af-91ab-2d7cd011db47"
