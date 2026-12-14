@@ -20,7 +20,7 @@ param (
     [string]$Version,
 
     [Parameter(Mandatory = $false)]
-    [ValidateSet("exe", "msi", "msix", IgnoreCase = $false)]
+    [ValidateSet("msix", IgnoreCase = $false)]
     [string]$Type,
 
     [Parameter(Mandatory = $false)]
