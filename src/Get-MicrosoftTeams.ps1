@@ -1,6 +1,6 @@
 param (
     [Parameter(Mandatory = $true)]
-    [ValidateSet("dev", "prod", "life", "gcc", "gcchigh", "dod", "gallatin", IgnoreCase = $false)]
+    [ValidateSet("prod", "life", "gcc", "gcchigh", "dod", "gallatin", IgnoreCase = $false)]
     [string]$Environment,
 
     [Parameter(Mandatory = $true)]
@@ -39,7 +39,7 @@ $TenantId = $TenantId.ToLower()
 $ObjectId = $ObjectId.ToLower()
 
 #
-if ($Environment -eq "dev" -or $Environment -eq "prod" -or $Environment -eq "life" -or $Environment -eq "gcc") {
+if ($Environment -eq "prod" -or $Environment -eq "life" -or $Environment -eq "gcc") {
     $ecsUrl = "https://config.teams.microsoft.com"
 }
 if ($Environment -eq "gcchigh") {
