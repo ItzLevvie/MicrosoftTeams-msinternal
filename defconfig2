@@ -4,7 +4,7 @@ URLs for the latest Canary (R0) build of Microsoft Teams:
   26345.300.5497.6982 (win-x64) - published on Friday, December 11, 2026 at 5:29 AM with 294 MB: https://staticsint.teams.cdn.office.net/production-windows-x64/26345.300.5497.6982/MSTeams-x64.msix
   26345.300.5497.6982 (win-x86) - published on Friday, December 11, 2026 at 5:30 AM with 273 MB: https://staticsint.teams.cdn.office.net/production-windows-x86/26345.300.5497.6982/MSTeams-x86.msix
   26345.300.5497.6982 (win-arm64) - published on Friday, December 11, 2026 at 5:29 AM with 296 MB: https://staticsint.teams.cdn.office.net/production-windows-arm64/26345.300.5497.6982/MSTeams-arm64.msix
-  26351.1600.5530.7628 (osx-x64 + osx-arm64) - published on Thursday, December 17, 2026 at 6:30 PM with 367 MB: https://staticsint.teams.cdn.office.net/production-osx/26351.1600.5530.7628/MicrosoftTeams.pkg
+  26352.200.5533.2640 (osx-x64 + osx-arm64) - published on Friday, December 18, 2026 at 5:14 AM with 367 MB: https://staticsint.teams.cdn.office.net/production-osx/26352.200.5533.2640/MicrosoftTeams.pkg
 
   Teams 2.1 — Microsoft Teams Rooms:
   26345.300.5497.6982 (win-x64) - published on Friday, December 11, 2026 at 5:29 AM with 181 MB: https://staticsint.teams.cdn.office.net/production-windows-x64/26345.300.5497.6982/MSTeams-Rooms-x64.msix
@@ -16,25 +16,25 @@ URLs for the latest Canary (R0) build of Microsoft Teams:
 URLs for the latest Canary SlimCore (R0s) build of Microsoft Teams:
 
   Teams 2.1 — Microsoft Teams:
-  26351.2000.5532.355 (win-x64) - published on Thursday, December 17, 2026 at 9:51 PM with 280 MB: https://staticsint.teams.cdn.office.net/production-windows-x64/26351.2000.5532.355/MSTeams-x64.msix
-  26351.2000.5532.355 (win-x86) - published on Thursday, December 17, 2026 at 9:52 PM with 260 MB: https://staticsint.teams.cdn.office.net/production-windows-x86/26351.2000.5532.355/MSTeams-x86.msix
-  26351.2000.5532.355 (win-arm64) - published on Thursday, December 17, 2026 at 9:51 PM with 283 MB: https://staticsint.teams.cdn.office.net/production-windows-arm64/26351.2000.5532.355/MSTeams-arm64.msix
-  26351.1900.5532.353 (osx-x64 + osx-arm64) - published on Thursday, December 17, 2026 at 11:24 PM with 367 MB: https://staticsint.teams.cdn.office.net/production-osx/26351.1900.5532.353/MicrosoftTeams.pkg
+  26351.2300.5533.447 (win-x64) - published on Friday, December 18, 2026 at 2:56 AM with 280 MB: https://staticsint.teams.cdn.office.net/production-windows-x64/26351.2300.5533.447/MSTeams-x64.msix
+  26351.2300.5533.447 (win-x86) - published on Friday, December 18, 2026 at 2:56 AM with 260 MB: https://staticsint.teams.cdn.office.net/production-windows-x86/26351.2300.5533.447/MSTeams-x86.msix
+  26351.2300.5533.447 (win-arm64) - published on Friday, December 18, 2026 at 2:55 AM with 283 MB: https://staticsint.teams.cdn.office.net/production-windows-arm64/26351.2300.5533.447/MSTeams-arm64.msix
+  26351.2300.5533.444 (osx-x64 + osx-arm64) - published on Friday, December 18, 2026 at 4:48 AM with 367 MB: https://staticsint.teams.cdn.office.net/production-osx/26351.2300.5533.444/MicrosoftTeams.pkg
 
   Teams 2.1 — Microsoft Teams Rooms:
-  26351.2000.5532.355 (win-x64) - published on Thursday, December 17, 2026 at 9:51 PM with 181 MB: https://staticsint.teams.cdn.office.net/production-windows-x64/26351.2000.5532.355/MSTeams-Rooms-x64.msix
-  26351.2000.5532.355 (win-x86) - published on Thursday, December 17, 2026 at 9:52 PM with 168 MB: https://staticsint.teams.cdn.office.net/production-windows-x86/26351.2000.5532.355/MSTeams-Rooms-x86.msix
-  26351.2000.5532.355 (win-arm64) - published on Thursday, December 17, 2026 at 9:51 PM with 184 MB: https://staticsint.teams.cdn.office.net/production-windows-arm64/26351.2000.5532.355/MSTeams-Rooms-arm64.msix
+  26351.2300.5533.447 (win-x64) - published on Friday, December 18, 2026 at 2:56 AM with 181 MB: https://staticsint.teams.cdn.office.net/production-windows-x64/26351.2300.5533.447/MSTeams-Rooms-x64.msix
+  26351.2300.5533.447 (win-x86) - published on Friday, December 18, 2026 at 2:56 AM with 168 MB: https://staticsint.teams.cdn.office.net/production-windows-x86/26351.2300.5533.447/MSTeams-Rooms-x86.msix
+  26351.2300.5533.447 (win-arm64) - published on Friday, December 18, 2026 at 2:55 AM with 184 MB: https://staticsint.teams.cdn.office.net/production-windows-arm64/26351.2300.5533.447/MSTeams-Rooms-arm64.msix
 
 ————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
 URLs for the latest Teams (R1) build of Microsoft Teams:
 
   Teams 2.1 — Microsoft Teams:
-  26350.2000.5524.7306 (win-x64) - published on Wednesday, December 16, 2026 at 6:03 PM with 280 MB: https://staticsint.teams.cdn.office.net/production-windows-x64/26350.2000.5524.7306/MSTeams-x64.msix
-  26350.2000.5524.7306 (win-x86) - published on Wednesday, December 16, 2026 at 6:04 PM with 260 MB: https://staticsint.teams.cdn.office.net/production-windows-x86/26350.2000.5524.7306/MSTeams-x86.msix
-  26350.2000.5524.7306 (win-arm64) - published on Wednesday, December 16, 2026 at 6:03 PM with 283 MB: https://staticsint.teams.cdn.office.net/production-windows-arm64/26350.2000.5524.7306/MSTeams-arm64.msix
-  26350.2000.5524.7285 (osx-x64 + osx-arm64) - published on Wednesday, December 16, 2026 at 7:19 PM with 367 MB: https://staticsint.teams.cdn.office.net/production-osx/26350.2000.5524.7285/MicrosoftTeams.pkg
+  26351.2200.5532.8590 (win-x64) - published on Friday, December 18, 2026 at 2:01 AM with 280 MB: https://staticsint.teams.cdn.office.net/production-windows-x64/26351.2200.5532.8590/MSTeams-x64.msix
+  26351.2200.5532.8590 (win-x86) - published on Friday, December 18, 2026 at 2:02 AM with 260 MB: https://staticsint.teams.cdn.office.net/production-windows-x86/26351.2200.5532.8590/MSTeams-x86.msix
+  26351.2200.5532.8590 (win-arm64) - published on Friday, December 18, 2026 at 2:01 AM with 283 MB: https://staticsint.teams.cdn.office.net/production-windows-arm64/26351.2200.5532.8590/MSTeams-arm64.msix
+  26351.2200.5532.8580 (osx-x64 + osx-arm64) - published on Friday, December 18, 2026 at 5:13 AM with 367 MB: https://staticsint.teams.cdn.office.net/production-osx/26351.2200.5532.8580/MicrosoftTeams.pkg
 
 ————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
@@ -81,9 +81,9 @@ URLs for the latest TAP/Beta Users (R3 or TAP) build of Microsoft Teams:
 URLs for the latest Early Access (R3.6 or EA) build of Microsoft Teams:
 
   Teams 2.1 — Microsoft Teams:
-  26334.1703.5459.7547 (win-x64) - published on Thursday, December 3, 2026 at 11:42 PM with 293 MB: https://statics.teams.cdn.office.net/production-windows-x64/26334.1703.5459.7547/MSTeams-x64.msix
-  26334.1703.5459.7547 (win-x86) - published on Thursday, December 3, 2026 at 11:43 PM with 273 MB: https://statics.teams.cdn.office.net/production-windows-x86/26334.1703.5459.7547/MSTeams-x86.msix
-  26334.1703.5459.7547 (win-arm64) - published on Thursday, December 3, 2026 at 11:42 PM with 296 MB: https://statics.teams.cdn.office.net/production-windows-arm64/26334.1703.5459.7547/MSTeams-arm64.msix
+  26334.1708.5530.6563 (win-x64) - published on Thursday, December 17, 2026 at 5:34 PM with 293 MB: https://statics.teams.cdn.office.net/production-windows-x64/26334.1708.5530.6563/MSTeams-x64.msix
+  26334.1708.5530.6563 (win-x86) - published on Thursday, December 17, 2026 at 5:34 PM with 273 MB: https://statics.teams.cdn.office.net/production-windows-x86/26334.1708.5530.6563/MSTeams-x86.msix
+  26334.1708.5530.6563 (win-arm64) - published on Thursday, December 17, 2026 at 5:33 PM with 296 MB: https://statics.teams.cdn.office.net/production-windows-arm64/26334.1708.5530.6563/MSTeams-arm64.msix
   26334.2006.5488.1498 (osx-x64 + osx-arm64) - published on Thursday, December 10, 2026 at 1:09 AM with 367 MB: https://statics.teams.cdn.office.net/production-osx/26334.2006.5488.1498/MicrosoftTeams.pkg
 
 ————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
